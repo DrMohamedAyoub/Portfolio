@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Dr. Mohamed Ayoub — Dentist (BDS)</title>
+<meta name="claude:search" content="English personal portfolio website for a general dentist in Cairo, Egypt. Shows an about section, services, before-and-after clinical cases with comparison sliders and radiographs, experience and credentials, and contact details. Clean teal design inspired by dental shade guides.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap">
+<style>
+:root{--bg:#f6f9f9;--surface:#fff;--ink:#12303b;--muted:#4d6770;--line:#d5e3e4;--accent:#1f8a8a;--accent-ink:#fff;--soft:#e4f1f1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1b20;--surface:#15272d;--ink:#e8f3f3;--muted:#9bb5ba;--line:#244047;--accent:#4cc2c0;--accent-ink:#0e1b20;--soft:#1a3238;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1b20;--surface:#15272d;--ink:#e8f3f3;--muted:#9bb5ba;--line:#244047;--accent:#4cc2c0;--accent-ink:#0e1b20;--soft:#1a3238;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Readex Pro",system-ui,"Segoe UI",sans-serif;line-height:1.7;font-weight:300}
+a{color:inherit}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:18px 0;font-size:15px}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.hero{padding:48px 0 56px}h1{font-size:clamp(38px,9vw,72px);line-height:1.1;margin:0 0 18px;font-weight:700;letter-spacing:-.02em}
+.hero p{font-size:19px;color:var(--muted);max-width:34em;margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-inline-start:8px}
+.shades{display:flex;margin-top:44px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.shades span{flex:1;height:64px;display:flex;align-items:flex-end;padding:6px 8px;font-size:12px;color:#5a5a50}
+section{padding:56px 0;border-top:1px solid var(--line)}h2{font-size:30px;margin:0 0 24px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}.card h3{margin:0 0 6px;font-size:18px;font-weight:600}.card p{margin:0;color:var(--muted);font-size:15px}
+.about{display:grid;grid-template-columns:1fr;gap:24px}@media(min-width:720px){.about{grid-template-columns:2fr 1fr}}
+.facts{background:var(--soft);border-radius:12px;padding:20px;font-size:15px}.facts b{display:block;font-weight:600}.facts div+div{margin-top:12px}
+.ba{position:relative;aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:var(--soft);user-select:none}
+.ba .layer{position:absolute;inset:0}.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .tag{position:absolute;top:10px;background:rgba(18,48,59,.78);color:#fff;font-size:13px;padding:2px 12px;border-radius:999px}
+.ba .before .tag{left:10px}.ba .after .tag{right:10px}
+.ba input{position:absolute;inset:auto 0 8px 0;width:100%;accent-color:var(--accent);margin:0}
+.case h3{margin:12px 0 2px;font-size:17px;font-weight:600}.case p{margin:0;color:var(--muted);font-size:14px}
+.note{margin-top:10px!important;padding-inline-start:12px;border-inline-start:3px solid var(--accent);font-size:13px!important}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}.gal figcaption{font-size:13px;color:var(--muted);margin-top:4px}
+ul.list{list-style:none;padding:0;margin:0;display:grid;gap:12px}ul.list li{padding-inline-start:18px;border-inline-start:3px solid var(--accent)}ul.list small{display:block;color:var(--muted)}
+footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}.contact a,.contact span{display:block;margin:4px 0}
+</style>
+<noscript><style>.ba{aspect-ratio:auto!important;overflow:visible;background:none}.ba .layer{position:relative;inset:auto;margin-bottom:8px}.ba img{position:static;height:auto;display:block;border-radius:10px}.ba .tag{top:10px}.ba input{display:none}</style></noscript>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#cases">Cases</a><a href="#creds">Experience</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+<h1>Dr. Mohamed Ayoub<br>Dentist</h1>
+<p>Senior general dental practitioner (BDS, MFDS Part 1, Royal College of Surgeons of England). Aesthetic composite restorations, endodontics and fixed prosthodontics in Cairo.</p>
+<a class="btn" href="#contact">Book an appointment</a><a class="btn alt" href="#cases">See cases</a>
+<div class="shades" aria-hidden="true"><span style="background:#fbfaf3">A1</span><span style="background:#f4f1e2">A2</span><span style="background:#ece6cf">B2</span><span style="background:#e3dbbd">A3</span><span style="background:#d9cfa8">C2</span><span style="background:#cdbf93">D3</span></div>
+</header>
+<section id="about"><h2>About</h2><div class="about">
+<p>General dentist (BDS, GPA 3.6/4.0) with 4+ years of clinical experience that began chairside in an upscale private clinic and has grown to include a military hospital, a specialized dental center and private practice. Skilled in aesthetic composite restorations, endodontics, fixed prosthodontics and extractions, with a consultative approach to treatment planning and strict infection control.</p>
+<div class="facts"><div><b>Experience</b>4+ years</div><div><b>Currently</b>Zahraa Nasr City Specialized Dental Center (GOSC)</div><div><b>Location</b>Cairo, Egypt</div></div></div></section>
+<section id="services"><h2>Services</h2><div class="grid">
+<div class="card"><h3>Examination &amp; Diagnosis</h3><p>Clinical examination, periapical and panoramic radiograph interpretation, and a clear treatment plan.</p></div>
+<div class="card"><h3>Aesthetic Composite Restorations</h3><p>Anterior and posterior direct restorations that match the natural tooth.</p></div>
+<div class="card"><h3>Root Canal Treatment</h3><p>Saving infected teeth and relieving pain with comfortable visits.</p></div>
+<div class="card"><h3>Crowns &amp; Bridges</h3><p>Fixed prosthodontics to replace damaged or missing teeth.</p></div>
+<div class="card"><h3>Simple &amp; Surgical Extractions</h3><p>Safe, comfortable extractions with post-operative follow-up.</p></div>
+<div class="card"><h3>Dental Emergencies</h3><p>Management of acute pain, infection and urgent dental problems.</p></div>
+</div></section>
+<section id="cases"><h2>Before &amp; After Cases</h2><p style="color:var(--muted);margin-top:-12px">Drag the slider to compare before and after treatment.</p>
+<div class="grid">
+<div class="case"><div class="ba" data-ba><div class="layer before"><img src="img01.jpg" loading="lazy" alt="Molar before restoration: deep decay and lost crown structure"><span class="tag">Before</span></div><div class="layer after"><img src="img02.jpg" loading="lazy" alt="Molar after direct composite restoration"><span class="tag">After</span></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison"></div><h3>Posterior Composite Restoration</h3><p>Direct restoration to rebuild the tooth’s shape and function</p></div>
+<div class="case"><div class="ba" data-ba><div class="layer before"><img src="img03.jpg" loading="lazy" alt="Broken-down tooth with extensive decay before the crown"><span class="tag">Before</span></div><div class="layer after"><img src="img04.jpg" loading="lazy" alt="Tooth restored with a composite crown"><span class="tag">After</span></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison"></div><h3>Composite Crown</h3><p>Rebuilding a broken-down tooth with a composite crown</p></div>
+<div class="case"><div class="ba" data-ba style="aspect-ratio:17/20"><div class="layer before"><img src="img05.jpg" loading="lazy" alt="Endodontically treated tooth before restoration"><span class="tag">Before</span></div><div class="layer after"><img src="img06.jpg" loading="lazy" alt="Tooth after direct composite restoration"><span class="tag">After</span></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison"></div><h3>Direct Composite Restoration after Endodontic Treatment</h3><p>Restoring the tooth after root canal treatment</p></div>
+<div class="case"><div class="ba" data-ba style="aspect-ratio:9/8"><div class="layer before"><img src="img07.jpg" loading="lazy" alt="Teeth before scaling: heavy calculus and staining"><span class="tag">Before</span></div><div class="layer after"><img src="img08.jpg" loading="lazy" alt="Teeth after calculus and stain removal"><span class="tag">After</span></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison"></div><h3>Scaling</h3><p>Removal of accumulated calculus and stains</p></div>
+<div class="case" style="grid-column:1/-1"><div class="ba" data-ba style="aspect-ratio:2/1"><div class="layer before"><img src="img09.jpg" loading="lazy" alt="Anterior teeth before treatment: stains, decay and worn edges"><span class="tag">Before</span></div><div class="layer after"><img src="img10.jpg" loading="lazy" alt="Anterior teeth after composite restorations"><span class="tag">After</span></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison"></div><h3>Aesthetic Restoration of Anterior Teeth</h3><p>Composite restorations to rebuild shape and shade</p><p class="note">Clinical note: surface anatomy was not sculpted, as the patient declined it.</p></div>
+<div class="case"><div class="ba" data-ba style="aspect-ratio:4/5"><div class="layer before"><img src="img11.jpg" loading="lazy" alt="Molar before treatment: dark decay on the chewing surface"><span class="tag">Before</span></div><div class="layer after"><img src="img12.jpg" loading="lazy" alt="Molar after restoration"><span class="tag">After</span></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison"></div><h3>Posterior Tooth Restoration</h3><p>Rebuilding the shape and function of a decayed molar</p></div>
+<div class="case" style="grid-column:1/-1"><div class="gal"><figure><img src="img13.jpg" loading="lazy" alt="Radiograph before treatment: deep carious lesion"><figcaption>Pre-operative radiograph</figcaption></figure><figure><img src="img14.jpg" loading="lazy" alt="Tooth isolated with rubber dam and clamp during treatment"><figcaption>Rubber dam isolation</figcaption></figure><figure><img src="img15.jpg" loading="lazy" alt="Restored molar after treatment"><figcaption>Final restoration</figcaption></figure><figure><img src="img16.jpg" loading="lazy" alt="Radiograph after treatment"><figcaption>Post-operative radiograph</figcaption></figure></div><h3>Deep Carious Molar: Isolation, Restoration &amp; Radiographic Follow-up</h3><p>Treated under rubber dam isolation, with radiographs before and after treatment</p></div>
+</div></section>
+<section id="creds"><h2>Experience &amp; Credentials</h2><ul class="list">
+<li>Senior General Practitioner Dentist<small>Zahraa Nasr City Specialized Dental Center (GOSC), Cairo · Apr 2026 – Present</small></li>
+<li>General Practitioner Dentist &amp; Clinical Lead<small>Private Dental Practice (Gesr El Suez), Cairo · Jun 2026 – Present</small></li>
+<li>Operator Dentist<small>Ahmed Galal Military Hospital, Ministry of Defense · Aug 2024 – Oct 2024</small></li>
+<li>Dental Assistant<small>Dental Spa, El-Shorouk, Cairo · Oct 2022 – Oct 2025</small></li>
+<li>MFDS Part 1<small>Royal College of Surgeons of England · Apr 2024</small></li>
+<li>Bachelor of Dental Surgery (BDS), GPA 3.6/4.0<small>Future University in Egypt (FUE) · 2017 – 2023</small></li>
+<li>Anterior &amp; Posterior Composite Restorations Program<small>Dr. Sherif Khadr</small></li>
+<li>Clinical Dental Internship Program<small>SPC Academy</small></li>
+</ul></section>
+<section id="contact"><h2>Book an Appointment</h2><div class="contact">
+<a href="tel:+201013813582">Phone: +20 101 381 3582</a><a href="mailto:Mohamed.ayoub2110@gmail.com">Email: Mohamed.ayoub2110@gmail.com</a><span>Cairo, Egypt</span></div></section>
+</div>
+<footer><div class="wrap">© Dr. Mohamed Ayoub</div></footer>
+<script>
+document.querySelectorAll('[data-ba]').forEach(function(el){
+var r=el.querySelector('input'),a=el.querySelector('.after');
+function u(){a.style.clipPath='inset(0 0 0 '+r.value+'%)'}
+r.addEventListener('input',u);u();
+});
+</script>
+</body>
+</html>
